@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lab06_DragomirBogdan_1078</string>
+    <string name="navigation_drawer_open">Deschide meniu</string>
+    <string name="navigation_drawer_close">Inchide meniu</string>
+    <string name="menu_fragment1">Introducere Text (Fragment 1)</string>
+    <string name="menu_fragment2">Afisare Text (Fragment 2)</string>
+    <string name="hint_text">Introdu un text</string>
+    <string name="btn_trimite">Trimite</string>
+    <string name="tv_fara_text">Niciun text primit inca.</string>
+</resources>

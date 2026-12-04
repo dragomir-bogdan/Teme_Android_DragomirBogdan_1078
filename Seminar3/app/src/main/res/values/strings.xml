@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab03_DragomirBogdan_1078</string>
+    <string name="hint_text_nou">Introdu textul nou</string>
+    <string name="cb_confirmare">Confirm modificarea</string>
+    <string name="btn_schimba">Schimba textul</string>
+    <string name="tv_initial">Text initial</string>
+    <string name="msg_confirmare">Textul a fost actualizat!</string>
+    <string name="err_camp_gol">Campul nu poate fi gol!</string>
+</resources>

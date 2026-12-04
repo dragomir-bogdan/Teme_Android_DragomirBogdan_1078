@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab02_DragomirBogdan_1078</string>
+    <string name="btn_act2">Deschide Activity 2</string>
+    <string name="btn_act3">Deschide Activity 3</string>
+    <string name="hint_mesaj">Introdu un mesaj</string>
+    <string name="btn_trimite">Trimite si inchide</string>
+</resources>

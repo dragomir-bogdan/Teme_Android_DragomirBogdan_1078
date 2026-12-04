@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Lab04_DragomirBogdan_1078</string>
+    <string name="btn_adauga_obiect">Adauga obiect</string>
+    <string name="tv_gol">Nicio drona adaugata momentan.</string>
+    <string name="titlu_formular">DRONA</string>
+    <string name="hint_model">Model drona (ex: DJI Mini)</string>
+    <string name="hint_autonomie">Autonomie zbor (minute)</string>
+    <string name="lbl_categorie">Categorie:</string>
+    <string name="rb_hobby">Hobby</string>
+    <string name="rb_pro">Profesionala</string>
+    <string name="lbl_camera">Rezolutie camera:</string>
+    <string name="sw_gps">Are modul GPS</string>
+    <string name="lbl_rating">Rating stabilitate:</string>
+    <string name="lbl_accesorii">Accesorii incluse:</string>
+    <string name="cb_baterie">Baterie rezerva</string>
+    <string name="cb_elice">Set elice</string>
+    <string name="cb_geanta">Geanta transport</string>
+    <string name="btn_salveaza">SALVEAZA</string>
+    <string name="err_campuri">Completeaza modelul si autonomia!</string>
+
+    <string-array name="rezolutii_camera">
+        <item>Full HD (1080p)</item>
+        <item>2.7K</item>
+        <item>4K Ultra HD</item>
+    </string-array>
+</resources>

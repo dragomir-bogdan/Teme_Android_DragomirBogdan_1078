@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Lab05_DragomirBogdan_1078</string>
+    <string name="btn_adauga_element">Adauga element nou</string>
+    <string name="titlu_adaugare">Adaugare obiect!</string>
+    <string name="hint_model">Model drona</string>
+    <string name="hint_autonomie">Autonomie zbor (minute)</string>
+    <string name="lbl_categorie">Categorie:</string>
+    <string name="sw_gps">Are modul GPS</string>
+    <string name="lbl_data_expirare">Selectati data de expirare:</string>
+    <string name="btn_salveaza">SALVEAZA</string>
+    <string name="err_campuri">Completeaza modelul si autonomia!</string>
+    <string name="titlu_detalii">Vizualizare element selectat!</string>
+    <string name="titlu_dialog_stergere">Confirmare stergere</string>
+    <string name="msg_dialog_stergere">Sigur vrei sa stergi elementul?</string>
+    <string name="btn_da">Da</string>
+    <string name="btn_nu">Nu</string>
+
+    <string-array name="categorii_drona">
+        <item>Hobby</item>
+        <item>Semi-Profesionala</item>
+        <item>Profesionala</item>
+    </string-array>
+</resources>

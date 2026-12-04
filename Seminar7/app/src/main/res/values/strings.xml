@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lab07_DragomirBogdan_1078</string>
+    <string name="tv_initial">Apasa butonul pentru a descarca datele...</string>
+    <string name="btn_incarca">Incarca Datele</string>
+</resources>
