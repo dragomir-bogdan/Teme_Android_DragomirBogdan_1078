@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/btnInsert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Inserare telefon" />
+
+    <Button
+        android:id="@+id/btnSelectAll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Afisare toate" />
+
+    <Button
+        android:id="@+id/btnSelectByModel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Afisare model = Samsung" />
+
+    <Button
+        android:id="@+id/btnSelectByYear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Afisare ani 2021 - 2024" />
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. Stergere pret &lt; 2500" />
+
+    <Button
+        android:id="@+id/btnIncrement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="6. Incrementare an (model incepe cu 'i')" />
+
+    <ListView
+        android:id="@+id/listViewPhones"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
